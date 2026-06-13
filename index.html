@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ふたりの買い物リスト — サポート</title>
+<meta name="description" content="夫婦・カップルのための共有買い物リスト＆カレンダーアプリ「ふたりの買い物リスト」のサポート・お問い合わせページ。">
+<style>
+  :root {
+    --paper: #faf6f0;
+    --paper-deep: #f1eadf;
+    --surface: #fffdf9;
+    --ink: #4d463d;
+    --ink-sub: #94897a;
+    --line: #e3dac9;
+    --brown: #8a6f5c;
+    --brown-deep: #73604f;
+    --him: #5f7f93;
+    --her: #bd7355;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    font-family: "Zen Maru Gothic", "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo", sans-serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.9;
+    letter-spacing: 0.04em;
+    font-size: 16px;
+    word-break: break-all;
+    overflow-wrap: break-word;
+    line-break: strict;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 80px; }
+  header {
+    text-align: center;
+    padding: 56px 20px 40px;
+  }
+  .logo {
+    width: 84px; height: 84px;
+    margin: 0 auto 18px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 14px rgba(138,111,92,0.12);
+  }
+  .logo .dots { display: flex; gap: 7px; }
+  .logo .dots span { width: 13px; height: 13px; border-radius: 50%; display: block; }
+  .logo .him { background: var(--him); }
+  .logo .her { background: var(--her); }
+  h1 {
+    font-size: 26px;
+    line-height: 1.4;
+    letter-spacing: 0.02em;
+    font-weight: 700;
+    color: var(--brown-deep);
+  }
+  .tagline { color: var(--ink-sub); font-size: 15px; margin-top: 8px; }
+
+  section {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 28px 26px;
+    margin-top: 22px;
+  }
+  h2 {
+    font-size: 19px;
+    letter-spacing: 0.03em;
+    line-height: 1.5;
+    color: var(--brown-deep);
+    margin-bottom: 16px;
+    display: flex; align-items: center; gap: 9px;
+  }
+  h2::before {
+    content: "";
+    width: 6px; height: 20px;
+    border-radius: 3px;
+    background: var(--brown);
+    display: inline-block;
+  }
+  p { margin-bottom: 12px; }
+  p:last-child { margin-bottom: 0; }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: 8px; }
+
+  .faq dt {
+    font-weight: 700;
+    color: var(--brown-deep);
+    margin-top: 18px;
+  }
+  .faq dt:first-child { margin-top: 0; }
+  .faq dd { margin: 6px 0 0; color: var(--ink); }
+
+  .contact {
+    text-align: center;
+    background: var(--paper-deep);
+  }
+  .contact a.mail {
+    display: inline-block;
+    margin-top: 6px;
+    padding: 13px 28px;
+    background: var(--brown);
+    color: #fff;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    box-shadow: 0 4px 12px rgba(138,111,92,0.25);
+  }
+  .note { font-size: 13px; color: var(--ink-sub); margin-top: 14px; }
+
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    color: var(--ink-sub);
+    font-size: 13px;
+    line-height: 1.8;
+  }
+  footer a { color: var(--brown); }
+  a { color: var(--brown-deep); }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo"><div class="dots"><span class="him"></span><span class="her"></span></div></div>
+    <h1>ふたりの買い物リスト</h1>
+    <p class="tagline">夫婦・カップルのための共有買い物リスト＆カレンダー</p>
+  </header>
+
+  <div class="wrap">
+
+    <section>
+      <h2>アプリについて</h2>
+      <p>「ふたりの買い物リスト」は、夫婦・カップルがふたりで使う買い物メモと予定共有のアプリです。</p>
+      <ul>
+        <li>ふたりで同じ買い物リストをリアルタイム共有</li>
+        <li>誰が追加したかメンバーの色でひと目でわかる</li>
+        <li>食品・日用品・その他を付箋カラーで分類</li>
+        <li>定番アイテムをワンタップで追加</li>
+        <li>予定を共有カレンダーで管理（外部カレンダーの読み込みにも対応）</li>
+        <li>ホーム画面・ロック画面ウィジェットに対応</li>
+      </ul>
+    </section>
+
+    <section class="faq">
+      <h2>よくある質問</h2>
+      <dl>
+        <dt>Q. パートナーとどうやってつなぐの？</dt>
+        <dd>A. アプリ内で発行される招待コードを相手に送り、相手がそのコードを入力するとペアになります。</dd>
+
+        <dt>Q. リストが相手に反映されません</dt>
+        <dd>A. ふたりが同じペアに参加しているか、通信環境をご確認ください。改善しない場合は一度アプリを再起動してお試しください。</dd>
+
+        <dt>Q. 外部カレンダー（Googleカレンダー等）を表示したい</dt>
+        <dd>A. プロフィール設定の入力欄に、お使いのカレンダーの iCal 形式（限定公開）URL を登録すると、予定が読み取り専用で一緒に表示されます。</dd>
+
+        <dt>Q. ログイン方法は？</dt>
+        <dd>A. Apple または Google アカウントでログインできます。</dd>
+
+        <dt>Q. データを削除したい・アカウントを消したい</dt>
+        <dd>A. 下記のメールアドレスまでご連絡ください。対応いたします。</dd>
+      </dl>
+    </section>
+
+    <section class="contact">
+      <h2 style="justify-content:center">お問い合わせ</h2>
+      <p>ご質問・不具合のご報告は、こちらまでお気軽にどうぞ。</p>
+      <a class="mail" href="mailto:tim1209136@gmail.com?subject=【ふたりの買い物リスト】お問い合わせ">メールで問い合わせる</a>
+      <p class="note">tim1209136@gmail.com<br>※ 返信までお時間をいただく場合があります</p>
+    </section>
+
+    <footer>
+      <p><a href="privacy.html">プライバシーポリシー</a></p>
+      <p>© 2026 ふたりの買い物リスト</p>
+    </footer>
+
+  </div>
+</body>
+</html>
